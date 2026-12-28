@@ -56,7 +56,9 @@ The macOS archive needs macOS 15 or newer.
 <details>
 <summary>Build from source</summary>
 
-You need Blood 0.0.25, Clang 16+ and lld (`sudo apt install clang lld` on Ubuntu).
+You need Blood 0.0.25 and Clang 16+.
+On Linux, Blood links with lld (`sudo apt install clang lld` on Ubuntu).
+On macOS, Blood links with the linker from Xcode or the Command Line Tools. lld is not required.
 Set `BLOOD_CC` to select a different Clang.
 
 ```sh
