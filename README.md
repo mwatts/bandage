@@ -36,16 +36,22 @@ it reports the problem and keeps going.
 
 ## Quickstart
 
-On Linux x86-64 with AVX2, run this at the root of a Blood project.
+On Linux x86-64 with AVX2, or on macOS 15+ arm64, run this at the root of a Blood project.
 
 ```sh
+# Linux x86-64
 curl -fsSL https://github.com/anveld-dev/bandage/releases/latest/download/bandage-linux-x86_64.tar.gz | tar xz bandage
+
+# macOS arm64
+curl -fsSL https://github.com/anveld-dev/bandage/releases/latest/download/bandage-macos-arm64.tar.gz | tar xz bandage
+
 ./bandage
 ```
 
 [Releases](https://github.com/anveld-dev/bandage/releases) also include `linux-arm64` (Armv8.2-A
-with dot product) and `macos-arm64` (macOS 15+). Neither Blood nor Clang is required.
+with dot product). Neither Blood nor Clang is required.
 Linux needs glibc 2.36 or newer, as in Debian 12 and Ubuntu 24.04. Ubuntu 22.04 and RHEL 9 are too old.
+The macOS archive needs macOS 15 or newer.
 
 <details>
 <summary>Build from source</summary>
